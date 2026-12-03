@@ -1,0 +1,55 @@
+{
+ "slug": "tuk-tuk-philly-subs",
+ "biz": "Tuk Tuk Philly Subs",
+ "matched_name": "Tuk Tuk Philly Subs",
+ "matched_addr": "1110 E Main St, Richmond, VA 23219",
+ "fid": "0x89b111000c35a94f:0xd100944108277719",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-03T13:17:29-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "bytes": 129254,
+   "w": 900,
+   "h": 675,
+   "sha256": "9a49609659a326dc"
+  },
+  {
+   "file": "photo-2.jpg",
+   "bytes": 182594,
+   "w": 900,
+   "h": 675,
+   "sha256": "4ccde566ead56339"
+  },
+  {
+   "file": "photo-3.jpg",
+   "bytes": 197109,
+   "w": 900,
+   "h": 675,
+   "sha256": "e94957d19e5fd75d"
+  },
+  {
+   "file": "photo-4.jpg",
+   "bytes": 125379,
+   "w": 900,
+   "h": 675,
+   "sha256": "a632ecc16d642c7a"
+  },
+  {
+   "file": "photo-5.jpg",
+   "bytes": 237670,
+   "w": 900,
+   "h": 675,
+   "sha256": "aa9defda4dc4b34b"
+  },
+  {
+   "file": "photo-6.jpg",
+   "bytes": 168780,
+   "w": 900,
+   "h": 675,
+   "sha256": "a2d9262a24d5a9eb"
+  }
+ ],
+ "photos_available_on_listing": 10
+}
